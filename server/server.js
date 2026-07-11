@@ -11,7 +11,7 @@ app.use(cors({
   origin: [
     "http://localhost:5173",
     "http://localhost:3000",
-    "https://dream-frame-drab.vercel.app/"
+    "https://dream-frame-drab.vercel.app"
   ],
   methods: ["GET", "POST"],
 }));
